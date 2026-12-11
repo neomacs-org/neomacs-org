@@ -20,6 +20,25 @@ export const Footer = () => {
           <div className="brand-lisp-exp">
             <code>(provide 'neomacs-future)</code>
           </div>
+          <div className="brand-author-dense">
+            <img
+              className="author-avatar"
+              src="https://github.com/eval-exec.png?size=40"
+              alt="Eval Exec's GitHub avatar"
+              width={20}
+              height={20}
+              loading="lazy"
+            />
+            <span className="author-name">Author: Eval Exec</span>
+            <a
+              className="author-link"
+              href="https://github.com/eval-exec"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              github.com/eval-exec
+            </a>
+          </div>
         </div>
 
         <nav className="footer-col-dense" aria-labelledby="footer-runtime">
