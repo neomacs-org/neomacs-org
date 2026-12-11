@@ -1842,6 +1842,13 @@
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.brand-author-dense:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-muted);
 }
 
 .author-avatar {
@@ -1878,8 +1885,7 @@
   text-decoration: none;
 }
 
-.author-link:hover {
-  color: #ffffff;
+.brand-author-dense:hover .author-link {
   text-decoration: underline;
 }
 
