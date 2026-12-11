@@ -1995,20 +1995,32 @@
   scroll-margin-top: calc(var(--navbar-height) + 1rem);
 }
 
+.download-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
 .download-grid-dense {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 0.75rem;
 }
 
 .download-card-dense {
   display: flex;
+  flex: 1 1 210px;
   flex-direction: column;
   gap: 0.75rem;
   padding: 1rem;
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
+}
+
+/* Planned mobile targets share the WebAssembly card's width. */
+.download-card-dense.is-planned {
+  flex: 0 1 180px;
 }
 
 .download-card-head {
@@ -2034,6 +2046,13 @@
   color: var(--muted-color);
 }
 
+/* Pin every card's action to the bottom so Download / Preview / Coming soon line up. */
+.download-card-dense > .download-primary-btn,
+.download-card-dense > .download-preview-btn,
+.download-card-dense > .download-soon-btn {
+  margin-top: auto;
+}
+
 .download-primary-btn {
   display: flex;
   align-items: center;
@@ -2054,6 +2073,48 @@
 .download-primary-btn:hover {
   transform: translateY(-1px);
   box-shadow: 0 6px 18px rgba(255, 140, 26, 0.35);
+}
+
+.download-card-dense.is-planned {
+  background: var(--bg-surface);
+  border-style: dashed;
+}
+
+/* WebAssembly sits between the native builds and the planned mobile targets. */
+.download-card-dense.is-preview {
+  flex: 0 1 180px;
+  border-color: rgba(167, 158, 203, 0.28);
+}
+
+.download-preview-btn {
+  background: rgba(167, 158, 203, 0.14);
+  border: 1px solid rgba(167, 158, 203, 0.45);
+  color: #e6def5;
+}
+
+.download-preview-btn:hover {
+  background: rgba(167, 158, 203, 0.24);
+  border-color: var(--accent-lavender);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(167, 158, 203, 0.22);
+}
+
+.download-soon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 0.55rem 0.6rem;
+  background: var(--bg-surface);
+  border: 1px dashed var(--border-muted);
+  border-radius: var(--radius-sm);
+  color: var(--muted-color);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: default;
 }
 
 /* --------------------------------------------------------------------------
@@ -2240,5 +2301,32 @@
 
   .header-sponsor-btn {
     display: none;
+  }
+
+  /* On phones placeholder cards share the row instead of staying narrow. */
+  .download-card-dense.is-planned,
+  .download-card-dense.is-preview {
+    flex-grow: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Keep the logo + actions inside the viewport on narrow phones. */
+  .main-navbar {
+    padding: 0 0.6rem;
+  }
+
+  .logo-text {
+    font-size: calc(var(--navbar-height) * 0.5);
+  }
+
+  .header-window-icon {
+    width: calc(var(--navbar-height) * 0.66);
+    height: calc(var(--navbar-height) * 0.66);
+  }
+
+  /* Still 60% of the (scaled) wordmark. */
+  .logo-wip {
+    font-size: calc(var(--navbar-height) * 0.3);
   }
 }
