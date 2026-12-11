@@ -325,6 +325,77 @@ export const ArchitectureBento = () => {
               </div>
             </div>
           </div>
+
+          {/* Verification: GNU Emacs is the test oracle */}
+          <div className="bento-dense-card card-span-6">
+            <div className="card-dense-header">
+              <div className="card-crate-badge">
+                <span className="crate-type">VERIFICATION</span>
+                <span className="crate-name">test_matrix</span>
+              </div>
+              <span className="card-status-flag flag-cyan">GNU AS ORACLE</span>
+            </div>
+            <h3>Tested Against GNU Emacs</h3>
+            <p className="card-desc">
+              Every rewritten subsystem is diffed against a pinned GNU Emacs
+              build — Elisp semantics, TUI cells, GUI frames, and the top-500
+              MELPA package set — so parity is measured, not assumed.
+            </p>
+            <div className="test-chips">
+              <div className="test-chip">
+                <span className="test-chip-name">neovm-oracle-tests</span>
+                <span className="test-chip-role">Elisp parity suites</span>
+              </div>
+              <div className="test-chip">
+                <span className="test-chip-name">neomacs-tui-tests</span>
+                <span className="test-chip-role">PTY screen-cell diffs</span>
+              </div>
+              <div className="test-chip">
+                <span className="test-chip-name">neomacs-gui-tests</span>
+                <span className="test-chip-role">GUI scenario artifacts</span>
+              </div>
+              <div className="test-chip">
+                <span className="test-chip-name">neomacs-melpa-tests</span>
+                <span className="test-chip-role">top-500 package matrix</span>
+              </div>
+              <div className="test-chip">
+                <span className="test-chip-name">neomacs-infra</span>
+                <span className="test-chip-role">Doom/Spacemacs &amp; display fixtures</span>
+              </div>
+              <div className="test-chip">
+                <span className="test-chip-name">neomacs-parity-reference</span>
+                <span className="test-chip-role">pinned GNU build identity</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Performance measurement and introspection */}
+          <div className="bento-dense-card card-span-6">
+            <div className="card-dense-header">
+              <div className="card-crate-badge">
+                <span className="crate-type">PERFORMANCE</span>
+                <span className="crate-name">perf_and_diagnostics</span>
+              </div>
+              <span className="card-status-flag">MEASURED</span>
+            </div>
+            <h3>Measure, Then Improve</h3>
+            <p className="card-desc">
+              The goal is that every performance claim is reproducible:
+              realistic editor workloads run against pinned baselines and are
+              gated on instruction counts, while a localhost diagnostics server
+              exposes live metrics, flamegraphs, and pprof profiles.
+            </p>
+            <div className="test-chips">
+              <div className="test-chip">
+                <span className="test-chip-name">neomacs-perf</span>
+                <span className="test-chip-role">pinned-baseline A/B runs</span>
+              </div>
+              <div className="test-chip">
+                <span className="test-chip-name">neomacs-diagnostics</span>
+                <span className="test-chip-role">live metrics · flamegraphs · pprof</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

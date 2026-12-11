@@ -10,7 +10,7 @@
   position: relative;
   background-color: var(--bg-color);
   color: var(--text-color);
-  background-image: 
+  background-image:
     radial-gradient(ellipse 70% 45% at 50% 0%, rgba(255, 165, 61, 0.06), transparent),
     linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
@@ -315,7 +315,7 @@
 .cockpit-grid-bg {
   position: absolute;
   inset: 0;
-  background-image: 
+  background-image:
     linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
   background-size: 28px 28px;
@@ -1195,6 +1195,35 @@
 
 .buffer-roadmap .card-desc {
   margin-bottom: 0;
+}
+
+/* Verification test matrix */
+.test-chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.5rem;
+}
+
+.test-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0.5rem 0.65rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.test-chip-name {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.test-chip-role {
+  font-size: 0.68rem;
+  color: var(--muted-color);
 }
 
 /* Project status card (shares the bento row with the buffer roadmap) */
