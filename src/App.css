@@ -1833,6 +1833,44 @@
   color: var(--accent-lavender);
 }
 
+.brand-author-dense {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted-color);
+}
+
+.brand-author-dense svg {
+  color: var(--accent-lavender);
+  flex-shrink: 0;
+}
+
+.author-avatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid var(--border-muted);
+  flex-shrink: 0;
+}
+
+.author-name {
+  color: var(--text-dim);
+}
+
+.author-link {
+  color: var(--accent-gold-solid);
+  text-decoration: none;
+}
+
+.author-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
 .footer-col-dense h3 {
   font-family: var(--font-mono);
   font-size: 0.75rem;
