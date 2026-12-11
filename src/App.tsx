@@ -96,16 +96,6 @@ const HeroCockpit = ({
 
         {/* Action CTAs */}
         <div className="cockpit-actions">
-          <button
-            type="button"
-            className="btn-dense btn-wasm"
-            onClick={onBootWasm}
-            title="Launch in-page WebAssembly sandbox"
-          >
-            <WasmIcon size={14} />
-            <span>Launch WASM</span>
-          </button>
-
           <a
             href="https://github.com/eval-exec/neomacs"
             target="_blank"
@@ -125,6 +115,16 @@ const HeroCockpit = ({
             <Youtube size={14} className="ico-yt" aria-hidden="true" />
             <span>Watch Demo</span>
           </a>
+
+          <button
+            type="button"
+            className="btn-dense btn-wasm"
+            onClick={onBootWasm}
+            title="Launch in-page WebAssembly sandbox"
+          >
+            <WasmIcon size={14} />
+            <span>Launch WASM</span>
+          </button>
 
           <a
             href="https://github.com/sponsors/eval-exec"
