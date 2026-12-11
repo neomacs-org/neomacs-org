@@ -52,7 +52,6 @@
 .section-sub-dense {
   font-size: 0.92rem;
   color: var(--text-dim);
-  max-width: 680px;
   line-height: 1.55;
 }
 
@@ -298,7 +297,6 @@
   font-size: 1rem;
   color: var(--text-dim);
   line-height: 1.55;
-  max-width: 880px;
 }
 
 /* --------------------------------------------------------------------------
@@ -1860,7 +1858,6 @@
   font-size: 0.82rem;
   color: var(--text-dim);
   line-height: 1.5;
-  max-width: 420px;
   margin-bottom: 0.75rem;
 }
 

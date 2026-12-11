@@ -8,13 +8,10 @@ import {
   Smartphone,
   Terminal,
 } from 'lucide-react';
-import releaseData from '../data/latest-release.json';
 import { WasmIcon } from './WasmIcon';
 
 const RELEASES_URL = 'https://github.com/eval-exec/neomacs/releases';
 const WASM_URL = 'https://eval-exec.github.io/neomacs/';
-
-const release = releaseData as { tag: string };
 
 type Platform = {
   id: string;
@@ -122,9 +119,9 @@ export const DownloadSection = () => {
         </div>
         <h2>Native builds for Linux, macOS and Windows</h2>
         <p className="section-sub-dense">
-          Latest release {release.tag} — Linux, macOS and Windows on x86_64 and ARM64.
-          Linux is the primary target; macOS and Windows builds are experimental.
-          Android and iOS are planned.
+          Linux, macOS and Windows on x86_64 and ARM64. Linux is the primary
+          target; macOS and Windows builds are experimental. Android and iOS are
+          planned.
         </p>
       </div>
 
