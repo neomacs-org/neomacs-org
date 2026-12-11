@@ -1803,8 +1803,9 @@
 }
 
 .brand-icon {
-  width: 20px;
-  height: 20px;
+  /* Same size as the navbar mark. */
+  width: calc(var(--navbar-height) * 0.8);
+  height: calc(var(--navbar-height) * 0.8);
 }
 
 .brand-name {
