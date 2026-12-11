@@ -344,8 +344,11 @@
 
 .cockpit-sys-badge {
   display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
   gap: 0.4rem;
+  max-width: 100%;
   padding: 3px 8px;
   background: var(--bg-secondary);
   border: 1px solid var(--border-muted);
@@ -2002,25 +2005,43 @@
 }
 
 .download-grid-dense {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.75rem;
+}
+
+@media (max-width: 1100px) {
+  .download-grid-dense {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  /* Phones keep two cards per line. */
+  .download-grid-dense {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .download-card-dense {
+    padding: 0.8rem;
+  }
+
+  .download-primary-btn,
+  .download-preview-btn,
+  .download-soon-btn {
+    padding: 0.5rem 0.6rem;
+    font-size: 0.72rem;
+  }
 }
 
 .download-card-dense {
   display: flex;
-  flex: 1 1 210px;
   flex-direction: column;
   gap: 0.75rem;
   padding: 1rem;
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
-}
-
-/* Planned mobile targets share the WebAssembly card's width. */
-.download-card-dense.is-planned {
-  flex: 0 1 180px;
 }
 
 .download-card-head {
@@ -2046,7 +2067,7 @@
   color: var(--muted-color);
 }
 
-/* Pin every card's action to the bottom so Download / Preview / Coming soon line up. */
+/* Pin every card's action to the bottom so Download / Preview / Developing line up. */
 .download-card-dense > .download-primary-btn,
 .download-card-dense > .download-preview-btn,
 .download-card-dense > .download-soon-btn {
@@ -2080,9 +2101,7 @@
   border-style: dashed;
 }
 
-/* WebAssembly sits between the native builds and the planned mobile targets. */
 .download-card-dense.is-preview {
-  flex: 0 1 180px;
   border-color: rgba(167, 158, 203, 0.28);
 }
 
@@ -2303,11 +2322,6 @@
     display: none;
   }
 
-  /* On phones placeholder cards share the row instead of staying narrow. */
-  .download-card-dense.is-planned,
-  .download-card-dense.is-preview {
-    flex-grow: 1;
-  }
 }
 
 @media (max-width: 480px) {
