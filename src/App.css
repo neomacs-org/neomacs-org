@@ -121,7 +121,6 @@
 .header-window-icon {
   width: calc(var(--navbar-height) * 0.8);
   height: calc(var(--navbar-height) * 0.8);
-  animation: mark-spin 10s linear infinite;
 }
 
 .logo-text {
@@ -404,6 +403,10 @@
   width: 98px;
   height: 98px;
   flex-shrink: 0;
+}
+
+/* Shared by every NEO Emacs mark: navbar, hero and footer brand. */
+.mark-spin {
   animation: mark-spin 10s linear infinite;
 }
 
@@ -412,8 +415,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-mark,
-  .header-window-icon { animation: none; }
+  .mark-spin { animation: none; }
 }
 
 .hero-tagline {
