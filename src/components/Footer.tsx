@@ -22,24 +22,26 @@ export const Footer = () => {
             <code>(provide 'neomacs-future)</code>
           </div>
           <div className="brand-author-dense">
-            <span className="author-label">Author:</span>
             <img
               className="author-avatar"
-              src="https://github.com/eval-exec.png?size=40"
+              src="https://github.com/eval-exec.png?size=80"
               alt="Eval Exec's GitHub avatar"
-              width={20}
-              height={20}
+              width={44}
+              height={44}
               loading="lazy"
             />
-            <span className="author-name">Eval Exec</span>
-            <a
-              className="author-link"
-              href="https://github.com/eval-exec"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              github.com/eval-exec
-            </a>
+            <div className="author-meta">
+              <span className="author-label">Author:</span>
+              <span className="author-name">Eval Exec</span>
+              <a
+                className="author-link"
+                href="https://github.com/eval-exec"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/eval-exec
+              </a>
+            </div>
           </div>
         </div>
 

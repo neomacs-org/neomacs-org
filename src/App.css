@@ -1834,34 +1834,46 @@
 }
 
 .brand-author-dense {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 0.65rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--muted-color);
-}
-
-.brand-author-dense svg {
-  color: var(--accent-lavender);
-  flex-shrink: 0;
+  gap: 0.7rem;
+  margin-top: 0.9rem;
+  padding: 0.55rem 0.85rem 0.55rem 0.6rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
 }
 
 .author-avatar {
-  width: 20px;
-  height: 20px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   border: 1px solid var(--border-muted);
   flex-shrink: 0;
 }
 
+.author-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  font-family: var(--font-mono);
+}
+
+.author-label {
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-color);
+}
+
 .author-name {
-  color: var(--text-dim);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
 }
 
 .author-link {
+  font-size: 0.72rem;
   color: var(--accent-gold-solid);
   text-decoration: none;
 }
