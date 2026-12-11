@@ -15,7 +15,7 @@ export const Footer = () => {
           </div>
           <p className="brand-desc">
             Next-generation Emacs engine. Rewritten in Rust with a 120 FPS hardware compositor
-            powered by <code>wgpu</code>. Free software under GNU GPL-3.0.
+            powered by <code>wgpu</code>. Free software under GNU GPL-3.0-or-later.
           </p>
           <div className="brand-lisp-exp">
             <code>(provide 'neomacs-future)</code>
@@ -80,7 +80,7 @@ export const Footer = () => {
             className="footer-link-dense"
           >
             <Scale size={13} aria-hidden="true" />
-            <span>GNU GPL-3.0 License</span>
+            <span>GNU GPL-3.0-or-later License</span>
           </a>
           <a
             href="https://github.com/sponsors/eval-exec"
@@ -95,7 +95,7 @@ export const Footer = () => {
       </div>
 
       <div className="container footer-meta-dense">
-        <span>© 2026 NEO Emacs Project · GPL-3.0 Free Software</span>
+        <span>© 2026 NEO Emacs Project · GPL-3.0-or-later Free Software</span>
       </div>
     </footer>
   );

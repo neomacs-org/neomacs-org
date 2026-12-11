@@ -69,10 +69,10 @@ export const SponsorsSection = () => {
               href="https://github.com/eval-exec/neomacs?tab=GPL-3.0-1-ov-file"
               target="_blank"
               rel="noopener noreferrer"
-              title="GPL-3.0 licence"
+              title="GPL-3.0-or-later licence"
             >
               <Scale size={11} aria-hidden="true" />
-              GPL-3.0
+              GPL-3.0-or-later
             </a>{' '}
             licensed and will always be free and open source.
           </p>

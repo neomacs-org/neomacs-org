@@ -45,7 +45,7 @@ export const WasmSandbox = ({ bootTriggered = false }: WasmSandboxProps) => {
         </div>
 
         <div className="sandbox-meta">
-          <span className="meta-tag tag-cyan">COMPOSITOR: WebGPU</span>
+          <span className="meta-tag tag-cyan">COMPOSITOR: wgpu</span>
         </div>
 
         <div className="sandbox-actions">
@@ -97,11 +97,12 @@ export const WasmSandbox = ({ bootTriggered = false }: WasmSandboxProps) => {
                 </div>
 
                 <h3 className="standby-title">NEO Emacs, in your browser</h3>
-                <span className="standby-badge">RUST CORE · WEBGPU ENGINE</span>
+                <span className="standby-badge">RUST CORE · EXPERIMENTAL</span>
 
                 <p className="standby-desc">
-                  The real NEO Emacs compiled to WebAssembly — no installation, no
-                  download. It runs entirely client-side.
+                  The real NEO Emacs compiled to WebAssembly — experimental and
+                  incomplete. No installation, no download; it runs entirely
+                  client-side.
                 </p>
 
                 <div className="standby-specs">
@@ -109,10 +110,10 @@ export const WasmSandbox = ({ bootTriggered = false }: WasmSandboxProps) => {
                     <span className="spec-k">LISP</span> GNU Elisp
                   </span>
                   <span className="standby-spec">
-                    <span className="spec-k">GPU</span> wgpu / WebGPU
+                    <span className="spec-k">GPU</span> wgpu
                   </span>
                   <span className="standby-spec">
-                    <span className="spec-k">STARTUP</span> 0 MB on-demand
+                    <span className="spec-k">LOAD</span> on-demand
                   </span>
                 </div>
               </div>

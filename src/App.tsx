@@ -69,7 +69,7 @@ const HeroCockpit = ({
         <div className="cockpit-sys-badge">
           <span className="status-ping" aria-hidden="true" />
           <span className="sys-key">SYS_TARGET:</span>
-          <span className="sys-val">WGPU_VULKAN</span>
+          <span className="sys-val">WGPU_NATIVE</span>
           <span className="sys-sep">/</span>
           <span className="sys-key">ENGINE:</span>
           <span className="sys-val">NEOVM_RUST</span>
@@ -90,8 +90,9 @@ const HeroCockpit = ({
 
         <p className="cockpit-sub">
           Performance-first. 100% Hackable. Blazing 120 FPS.
-          Systematic Rust core rewrite with a native hardware compositor,
-          preemptive multi-threaded Elisp VM, and zero configuration breakages.
+          Systematic Rust core rewrite with a native GPU compositor,
+          experimental opt-in parallel Lisp threads, and a goal of 100%
+          observable-behavior compatibility with GNU Emacs.
         </p>
 
         {/* Action CTAs */}
@@ -148,7 +149,8 @@ const HeroCockpit = ({
         </div>
         <h2>Try NEO Emacs in your browser</h2>
         <p className="section-sub-dense">
-          The real Rust core compiled to WebAssembly — no installation required.
+          The real Rust core compiled to WebAssembly — experimental and incomplete,
+          but no installation required.
         </p>
       </div>
 
@@ -178,38 +180,38 @@ const Features = () => (
         <SubsystemCard
           code="MOD_01 // RUNTIME"
           icon={Cpu}
-          title="Rust Neovm VM"
-          description="Memory-safe, preemptive multi-threaded Elisp virtual machine with OS thread pools and zero memory leaks."
+          title="Rust NeoVM"
+          description="Memory-safe Rust Elisp VM with a maturing zero-pause GC; true multi-threaded Elisp is still in progress."
         />
         <SubsystemCard
           code="MOD_02 // RENDERER"
           icon={Zap}
           title="wgpu Compositor"
-          description="Direct hardware rendering on Vulkan, Metal, Direct3D 12, and WebGPU with sub-2.5ms frame times."
+          description="Direct hardware rendering through wgpu on Vulkan, Metal, and Direct3D 12, targeting a 120 FPS frame budget."
         />
         <SubsystemCard
           code="MOD_03 // ECOSYSTEM"
           icon={Layers}
-          title="100% Elisp ABI"
-          description="Drop-in compatible with existing init.el, Doom, Spacemacs, Magit, Org-mode, and LSP configurations."
+          title="Aiming for 100% Elisp ABI"
+          description="Neomacs aims for 100% compatibility with GNU Emacs, including init.el, Doom, Magit and LSP setups; 495 of the top 500 MELPA packages are covered by the package test matrix."
         />
         <SubsystemCard
           code="MOD_04 // BUFFERS"
           icon={Monitor}
-          title="Rich 4K Media Buffers"
-          description="Direct zero-copy 4K video streams, GPU-decoded image rasterization, and inline WPE WebKit buffers."
+          title="Rich Media Buffers"
+          description="GPU-resident video through zero-copy DMA-BUF, GPU-decoded image rasterization, and inline WPE WebKit buffers."
         />
         <SubsystemCard
           code="MOD_05 // MOTION"
           icon={MousePointer2}
-          title="21 Liquid Motion Modes"
-          description="Shader-accelerated smooth inertial scrolling, fluid kinetic physics, and particle cursor aura modes."
+          title="Unleash the Power of the GPU"
+          description="21 shader-driven scroll effects, buffer transitions, and reactive particle cursor modes rendered entirely on the GPU."
         />
         <SubsystemCard
           code="MOD_06 // INTEGRITY"
           icon={ShieldCheck}
           title="Memory Safety by Design"
-          description="Complete elimination of legacy C buffer overflows, wild pointers, and unexpected core segmentation faults."
+          description="Safe Rust removes the legacy C buffer overflows, wild pointers, and use-after-free bugs behind most Emacs crashes."
         />
       </div>
     </div>
