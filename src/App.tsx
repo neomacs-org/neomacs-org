@@ -41,7 +41,7 @@ const WipBanner = () => (
           <span className="wip-tag">ALPHA ADVISORY // EARLY SYSTEMS EXPERIMENT</span>
         </div>
         <h2 className="wip-headline-huge">
-          NEO EMACS IS A <mark className="wip-highlight-badge">WORK IN PROGRESS</mark>
+          NEO Emacs is a <mark className="wip-highlight-badge">work in progress</mark>
         </h2>
         <p className="wip-sub-prominent">
           Expect bugs, incomplete features, and breaking changes.
