@@ -198,7 +198,7 @@ const Features = () => (
           code="MOD_04 // BUFFERS"
           icon={Monitor}
           title="Rich Media Buffers"
-          description="GPU-resident video through zero-copy DMA-BUF, GPU-decoded image rasterization, and inline WPE WebKit buffers."
+          description="GPU-resident video through zero-copy DMA-BUF, GPU-decoded image rasterization, and inline cross-platform webview buffers."
         />
         <SubsystemCard
           code="MOD_05 // MOTION"

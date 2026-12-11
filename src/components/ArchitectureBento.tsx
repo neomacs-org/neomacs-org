@@ -54,7 +54,7 @@ export const ArchitectureBento = () => {
                 </div>
                 <div className="thread-crate">
                   <span className="thread-crate-name">neomacs-webview</span>
-                  <span className="thread-crate-desc">inline WPE WebKit buffers</span>
+                  <span className="thread-crate-desc">cross-platform webview backends</span>
                 </div>
                 <div className="thread-crate">
                   <span className="thread-crate-name">neomacs-video</span>
@@ -310,7 +310,7 @@ export const ArchitectureBento = () => {
               </div>
               <div className="status-item">
                 <span className="status-dot dot-progress" aria-hidden="true" />
-                <span className="status-name">4K video · WebKit · animations</span>
+                <span className="status-name">4K video · webview · animations</span>
                 <span className="status-state">works, experimental</span>
               </div>
               <div className="status-item">
