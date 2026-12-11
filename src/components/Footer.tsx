@@ -61,7 +61,7 @@ export const Footer = () => {
             rel="noopener noreferrer"
             className="footer-link-dense"
           >
-            <WasmIcon size={13} />
+            <WasmIcon size={13} className="ico-wasm" />
             <span>WebAssembly Target</span>
           </a>
           <a
@@ -70,7 +70,7 @@ export const Footer = () => {
             rel="noopener noreferrer"
             className="footer-link-dense"
           >
-            <Youtube size={13} aria-hidden="true" />
+            <Youtube size={13} className="ico-youtube" aria-hidden="true" />
             <span>4K Video Demonstration</span>
           </a>
         </nav>
@@ -83,7 +83,7 @@ export const Footer = () => {
             rel="noopener noreferrer"
             className="footer-link-dense"
           >
-            <Github size={13} aria-hidden="true" />
+            <Github size={13} className="ico-github" aria-hidden="true" />
             <span>github.com/eval-exec/neomacs</span>
           </a>
           <a
@@ -110,7 +110,7 @@ export const Footer = () => {
             rel="noopener noreferrer"
             className="footer-link-dense"
           >
-            <Heart size={13} aria-hidden="true" />
+            <Heart size={13} className="ico-sponsor" fill="currentColor" aria-hidden="true" />
             <span>Sponsor Maintainer</span>
           </a>
         </nav>
