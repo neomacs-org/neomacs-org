@@ -7,17 +7,19 @@ type InstallTab = 'curl' | 'nix' | 'wasm';
 export const InstallWidget = () => {
   const [activeTab, setActiveTab] = useState<InstallTab>('curl');
   const [copied, setCopied] = useState(false);
-  const [platform, setPlatform] = useState('x86_64-linux (vulkan/wayland)');
+  // The user agent identifies the OS but not the architecture, so the tag
+  // names the platform rather than guessing x86_64 vs arm64.
+  const [platform, setPlatform] = useState('linux (vulkan/wayland)');
 
   useEffect(() => {
     if (typeof window !== 'undefined' && navigator.userAgent) {
       const ua = navigator.userAgent;
       if (ua.includes('Mac')) {
-        setPlatform('aarch64-apple-darwin (metal)');
+        setPlatform('macos (metal)');
       } else if (ua.includes('Win')) {
-        setPlatform('x86_64-pc-windows (d3d12/vulkan)');
+        setPlatform('windows (d3d12/vulkan)');
       } else if (ua.includes('Linux')) {
-        setPlatform('x86_64-unknown-linux (vulkan)');
+        setPlatform('linux (vulkan/wayland)');
       }
     }
   }, []);

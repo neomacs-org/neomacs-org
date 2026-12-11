@@ -16,13 +16,13 @@ const PLATFORMS = [
     id: 'macos',
     label: 'macOS',
     icon: Apple,
-    note: 'Intel · Apple Silicon',
+    note: 'Intel · Apple Silicon · experimental',
   },
   {
     id: 'windows',
     label: 'Windows',
     icon: Monitor,
-    note: 'x86_64 · ARM64',
+    note: 'x86_64 · ARM64 · experimental',
   },
 ];
 
@@ -33,9 +33,10 @@ export const DownloadSection = () => (
         <span className="mono-idx">[01]</span>
         <span className="mono-title">DOWNLOAD_NEO_EMACS</span>
       </div>
-      <h2>Native builds for every platform</h2>
+      <h2>Native builds for Linux, macOS and Windows</h2>
       <p className="section-sub-dense">
         Latest release {release.tag} — Linux, macOS and Windows on x86_64 and ARM64.
+        Linux is the primary target; macOS and Windows builds are experimental.
       </p>
     </div>
 
