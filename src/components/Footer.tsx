@@ -8,7 +8,7 @@ export const Footer = () => {
         <div className="footer-brand-dense">
           <div className="brand-title-row">
             <span className="brand-bracket">[</span>
-            <img className="brand-icon" src="/favicon.svg" alt="" aria-hidden="true" />
+            <img className="brand-icon mark-spin" src="/favicon.svg" alt="" aria-hidden="true" />
             <span className="brand-bracket">]</span>
             <span className="brand-name">NEO Emacs</span>
             <span className="brand-chip">core: rust</span>

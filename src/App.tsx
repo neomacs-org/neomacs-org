@@ -80,7 +80,7 @@ const HeroCockpit = ({
 
         <div className="hero-lockup">
           <div className="hero-lockup-row">
-            <img className="hero-mark" src="/favicon.svg" alt="" aria-hidden="true" />
+            <img className="hero-mark mark-spin" src="/favicon.svg" alt="" aria-hidden="true" />
             <h1 className="cockpit-title">
               <span className="title-neo">NEO</span> <span className="title-emacs">Emacs</span>
             </h1>

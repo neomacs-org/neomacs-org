@@ -25,7 +25,7 @@ export const Navbar = ({ onBootWasm }: NavbarProps) => {
         <div className="nav-left">
           <a href="#" className="logo">
             <img
-              className="header-window-icon"
+              className="header-window-icon mark-spin"
               src="/favicon.svg"
               alt="NEO Emacs logo"
               aria-hidden="true"
