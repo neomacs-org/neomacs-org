@@ -89,10 +89,9 @@ const HeroCockpit = ({
         </div>
 
         <p className="cockpit-sub">
-          Performance-first. 100% Hackable. Blazing 120 FPS.
-          Systematic Rust core rewrite with a native GPU compositor,
-          experimental opt-in parallel Lisp threads, and a goal of 100%
-          observable-behavior compatibility with GNU Emacs.
+          GPU powered Emacs written in Rust with a modern display engine.
+          Aiming for modern design &amp; multi-threaded Elisp, 10x performance,
+          zero-pause concurrent GC and 100% Emacs compatibility.
         </p>
 
         {/* Action CTAs */}
