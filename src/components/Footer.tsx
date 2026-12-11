@@ -14,8 +14,9 @@ export const Footer = () => {
             <span className="brand-chip">core: rust</span>
           </div>
           <p className="brand-desc">
-            Next-generation Emacs engine. Rewritten in Rust with a 120 FPS hardware compositor
-            powered by <code>wgpu</code>. Free software under GNU GPL-3.0-or-later.
+            NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display
+            engine. Aiming for modern design &amp; multi-threaded Elisp, 10x
+            performance, zero-pause concurrent GC and 100% Emacs compatibility.
           </p>
           <div className="brand-lisp-exp">
             <code>(provide 'neomacs-future)</code>
