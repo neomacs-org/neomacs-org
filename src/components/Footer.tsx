@@ -22,6 +22,7 @@ export const Footer = () => {
             <code>(provide 'neomacs-future)</code>
           </div>
           <div className="brand-author-dense">
+            <span className="author-label">Author:</span>
             <img
               className="author-avatar"
               src="https://github.com/eval-exec.png?size=40"
@@ -30,7 +31,7 @@ export const Footer = () => {
               height={20}
               loading="lazy"
             />
-            <span className="author-name">Author: Eval Exec</span>
+            <span className="author-name">Eval Exec</span>
             <a
               className="author-link"
               href="https://github.com/eval-exec"
