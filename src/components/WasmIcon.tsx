@@ -2,8 +2,9 @@
    simple-icons, drawn in currentColor so callers colour it via `color`.
    Shared rather than duplicated: it appears in the hero button and again in
    the mockup window's title bar. */
-const WasmIcon = ({ size = 18 }: { size?: number }) => (
+const WasmIcon = ({ size = 18, className }: { size?: number; className?: string }) => (
   <svg
+    className={className}
     width={size}
     height={size}
     viewBox="0 0 24 24"

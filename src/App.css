@@ -1915,6 +1915,23 @@
   color: var(--accent-lavender);
 }
 
+/* Brand marks keep their official colours inside footer links. */
+.footer-link-dense .ico-wasm {
+  color: #654ff0;
+}
+
+.footer-link-dense .ico-youtube {
+  color: #ff0000;
+}
+
+.footer-link-dense .ico-github {
+  color: #ffffff;
+}
+
+.footer-link-dense .ico-sponsor {
+  color: #db61a2;
+}
+
 .footer-meta-dense {
   display: flex;
   align-items: center;
