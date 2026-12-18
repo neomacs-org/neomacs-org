@@ -2,10 +2,10 @@ name: Update sponsors
 
 on:
   schedule:
-    # Every 5 minutes — GitHub's minimum. Note it is a floor, not a promise:
-    # scheduled runs are queued and routinely delayed under load, and */5
-    # forces the round minutes, which are the most contended. Expect drift.
-    - cron: '*/5 * * * *'
+    # Every 10 minutes. GitHub's scheduler is best-effort: scheduled runs are
+    # queued and routinely delayed under load, so expect drift. Use
+    # workflow_dispatch below for an immediate refresh.
+    - cron: '*/10 * * * *'
   # Lets you run it by hand the moment a sponsor signs up, and makes the whole
   # thing testable without waiting a day.
   workflow_dispatch:
